@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exercise 9</title>
+  </head>
+  <body>
+    <h3>Exercise 9</h3>
+
+    <input type="number" id="numberInput" placeholder="Enter a number" />
+    <button id="btnEnter">Enter</button>
+
+    <p id="output">Output will appear here.</p>
+
+    <script>
+      document.getElementById("btnEnter").addEventListener("click", function () {
+        const value = document.getElementById("numberInput").value;
+        document.getElementById("output").textContent = "You entered: " + value;
+      });
+    </script>
+  </body>
+</html>
